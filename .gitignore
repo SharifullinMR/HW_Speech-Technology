@@ -1,0 +1,10 @@
+**/lightning_logs/
+**/__pycache__/
+**/*.pyc
+report.docx
+3-gram.pruned.1e-7.arpa
+3-gram.pruned.1e-7.arpa.gz
+4-gram.arpa.gz
+financial-3gram(1).arpa.gz
+report2.docx
+
